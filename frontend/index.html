@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quick Notes Application</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Quick Notes</h1>
+        <p>Write your thoughts. Save your ideas.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="note-form">
+
+            <h2 id="formHeading">Create a New Note</h2>
+
+            <input
+                type="text"
+                id="title"
+                placeholder="Enter note title"
+            >
+
+            <textarea
+                id="content"
+                placeholder="Write your note here..."
+            ></textarea>
+
+            <button id="saveBtn" onclick="saveNote()">
+                Add Note
+            </button>
+
+            <button
+                id="cancelBtn"
+                class="cancel-btn"
+                onclick="cancelEdit()"
+                hidden
+            >
+                Cancel Edit
+            </button>
+
+        </section>
+
+        <section class="notes-section">
+
+            <h2>My Saved Notes</h2>
+
+            <div id="notesContainer" class="notes-grid">
+                <p>Loading notes...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Quick Notes Application</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
